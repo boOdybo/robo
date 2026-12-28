@@ -1,9 +1,19 @@
 # Autonomous AI Service Robot Platform — Presentation
 
-An interactive graduation-project presentation describing an AI service robot platform and the integration of embedded systems, AI, and engineering design. It is a presentation, not proof of a deployed robot or validated performance. Team attribution and asset rights should be preserved.
+**Robotics and embedded systems · interactive presentation**
 
-## View the website
+An interactive graduation-project presentation describing a proposed AI service robot platform and integration of engineering, embedded systems and AI.
 
-[View the existing GitHub Pages site](https://boodybo.github.io/robo/).
+## Presentation coverage
 
-To inspect the static version locally, open `index.html` in a modern browser and retain the adjacent asset paths. Keep existing source attributions and review third-party licensing before redistribution.
+- Project-design narrative for a mobile service robot.
+- Interactive presentation and associated visual media.
+- Separate from firmware and from the summary presentation version.
+
+## View the existing presentation
+
+[Open the published site](https://boodybo.github.io/robo/) or open [`index.html`](index.html) locally in a modern browser. Keep the adjacent asset structure intact.
+
+## Project scope and attribution
+
+Team presentation only. Preserve author/team attribution and media rights. No deployed robot or validated performance is claimed. See [summary version](https://github.com/boOdybo/summery) for the related presentation.
